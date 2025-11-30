@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Create Trainer{% endblock %}
+
+{% block content %}
+<h1>Create Trainer</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<a href="{% url 'trainer_list' %}">Back</a>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Trainer List{% endblock %}
+
+{% block content %}
+<h1>Trainers</h1>
+<a href="{% url 'trainer_create' %}">Add Trainer</a>
+<ul>
+    {% for trainer in trainers %}
+        <li>{{ trainer.name }} - {{ trainer.experience_years }} years experience
+            - <a href="{% url 'trainer_detail' %}">Details</a>
+        </li>
+    {% empty %}
+        <li>No trainers available.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

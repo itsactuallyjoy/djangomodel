@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}Announcement Detail{% endblock %}
+
+{% block content %}
+<h1>{{ announcement.title }}</h1>
+<p>{{ announcement.message }}</p>
+<p>Date Posted: {{ announcement.date_posted }}</p>
+<a href="{% url 'announcement_list' %}">Back to Announcements</a>
+{% endblock %}
